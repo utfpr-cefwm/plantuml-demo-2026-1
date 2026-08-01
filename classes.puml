@@ -11,6 +11,7 @@ class Alerta <<abstract>> {
 }
 note left of Alerta : Alerta programado.\n\nPossui uma descrição que é\nexibida com a conclusão do\ntimer, na forma de um alerta.
 
+' Esta é uma classe para alertas criados com expressões de tempo relativas:
 class AlertaRelativo {
   constructor(desc, horExpr)
   + ajustar(horExpr)
