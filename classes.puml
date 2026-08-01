@@ -2,6 +2,11 @@
 
 top to bottom direction
 
+class Usuario {
+  + username
+  - senha
+}
+
 class Alerta <<abstract>> {
   - number timerHandler
   + Date horario
