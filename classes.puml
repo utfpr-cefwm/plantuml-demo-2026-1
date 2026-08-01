@@ -30,4 +30,8 @@ class AlertaAbsoluto {
 Alerta <|-- AlertaRelativo
 Alerta <|-- AlertaAbsoluto
 
+class BalaoAlerta {
+  + int: tipo
+}
+
 @enduml
