@@ -8,8 +8,8 @@ class Usuario {
 }
 
 class Alerta <<abstract>> {
-  constructor(desc, hor)
-  + ajustar(hor)
+  constructor(desc, horAbs)
+  + ajustar(horAbs)
   - number timerHandler
   + Date horario
   + boolean absoluto
